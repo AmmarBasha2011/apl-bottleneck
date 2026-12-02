@@ -1,0 +1,18 @@
+{
+  "name": "bottleneck",
+  "version": "1.0.0",
+  "title": "مكتبة bottleneck للغة APL",
+  "description": "دوال NumPy السريعة. كلمات عربية للغة APL تلف حزمة bottleneck.",
+  "entry": "bottleneck_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bottleneck"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bottleneck"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bottleneck"
+}
